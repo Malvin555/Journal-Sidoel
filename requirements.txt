@@ -1,0 +1,3 @@
+# No external dependencies currently required.
+# All imports in main.py are part of the Python Standard Library.
+# To install any future dependencies, run: pip install -r requirements.txt
