@@ -1,0 +1,25 @@
+{
+  "month": "MALVIN",
+  "year": "2025",
+  "identitas": {
+    "nama": "I Ketut Kerta Mudiarta",
+    "rombel": "XII PPLG",
+    "tempat_pkl": "PT. Sevanam Enterprise",
+    "pembimbing": "I Gusti Ngurah Dwi Aryastana,S.Kom."
+  },
+  "entries": [
+    {
+      "tanggal": "01 MALVIN 2025",
+      "kehadiran": "Hadir",
+      "jam_masuk": "08:55:16",
+      "jam_pulang": "17:46:30",
+      "kegiatan": "Melakukan refactoring pada project sebelumnya Dan mengubah package menjadi standar industry."
+    }
+  ],
+  "instruktur_dudi": {
+    "perusahaan": "PT. Sevanam Enterprise"
+  },
+  "guru_pembimbing": {
+    "nama": "I Gusti Ngurah Dwi Aryastana,S.Kom."
+  }
+}
